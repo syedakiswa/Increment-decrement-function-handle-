@@ -1,0 +1,41 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    .counter-container {
+        padding: 30px;
+        margin: 40px;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        background-color: #ffffff;
+        color: rgb(0, 0, 0);
+        margin-left: 70vh;
+        box-shadow: -4px 0px 20px #e4e0e0;
+        border-radius: 20px;
+        height: 50vh;
+        font-family: fantasy;
+        width: 30vw;
+    }
+    
+    h2 {
+        font-size: 40px;
+        font-weight: bold;
+    }
+    
+    h1 {
+        margin: 20px;
+        font-size: 40px;
+    }
+    
+    button {
+        font-size: large;
+        padding: 15px;
+        background-color: aliceblue;
+        border: none;
+        border-radius: 10px;
+        margin: 20px;
+        cursor: pointer;
+    }
